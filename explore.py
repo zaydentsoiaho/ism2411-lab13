@@ -33,4 +33,11 @@ print("\nExercise 4")
 print(len(big_south))
 print(big_south.head())
 
+#Exercise 5: A new column 
+
+df["per_unit"] = df["revenue"] / df ["quantity"]
+print("\nExercise 5")
+print(df.head())
+print(df["per_unit"].mean())
+
 
