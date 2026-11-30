@@ -1,3 +1,18 @@
+#Self-Assessment
+
+#1. A boolean filter checks each row against a condition and keeps
+# only the rows where the condition is True. For example, filtering for 
+# South keeps only sales from the South region. 
+
+#2. df["revenue"] returns a Series, which is one-dimesional. 
+# df[["revenue"]] returns a DataFrame with one column, which 
+# is two-dimensional. This matters when an operation requires 
+#a Series or a DataFrame. 
+
+#3. I would choose pandas because I can reuse the same code on 
+# updated sales data without repeating all the steps manually. 
+# This makes the analysis easier to repeat consistently. 
+
 import pandas as pd
 
 #Exercise 1: Load it 
