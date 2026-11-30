@@ -45,3 +45,9 @@ print("\nExercise 6")
 print(df["region"].unique())
 print(df["region"].value_counts())
 
+#Exercise 7: Select columns
+
+selected_columns = df[["region", "product", "revenue"]]
+
+print("\nExercise 7")
+print(selected_columns.shape)
