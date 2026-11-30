@@ -51,3 +51,10 @@ selected_columns = df[["region", "product", "revenue"]]
 
 print("\nExercise 7")
 print(selected_columns.shape)
+
+
+#Exercise 8: Save
+
+df.to_csv("data/explored.csv", index=False)
+print("\nExercise 8")
+print("Saved data/explored.csv")
