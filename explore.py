@@ -16,3 +16,11 @@ south = df[df["region"] == "South"]
 print("\nExercise 2")
 print(len(south))
 print(south.head())
+
+#Exercise 3: Top 5 from Revenue 
+
+top_five = df.sort_values("revenue", ascending=False).head(5)
+
+print("\nExercise 3")
+print(top_five)
+
