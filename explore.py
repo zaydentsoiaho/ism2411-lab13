@@ -40,4 +40,8 @@ print("\nExercise 5")
 print(df.head())
 print(df["per_unit"].mean())
 
+#Exercise 6: Unique values
+print("\nExercise 6")
+print(df["region"].unique())
+print(df["region"].value_counts())
 
