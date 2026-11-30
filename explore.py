@@ -9,3 +9,10 @@ print(df.shape)
 print(df.columns.tolist())
 print(df.dtypes)
 
+#Exercise 2: Filter by region 
+
+south = df[df["region"] == "South"]
+
+print("\nExercise 2")
+print(len(south))
+print(south.head())
